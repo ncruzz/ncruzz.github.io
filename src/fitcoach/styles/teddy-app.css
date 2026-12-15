@@ -1,0 +1,260 @@
+/* Shared visual language across Teddy's working screens. */
+.fit-app{--teddy-paper:#fffaf6;--teddy-ink:#171416;--teddy-rule:#17141626;--teddy-muted:#6b6267;background:#090a0a}
+.fit-app .main-content{max-width:1400px;padding:42px 40px}
+.fit-app .sidebar{background:#090a0a;border-right:1px solid #ffffff18}
+.fit-app .app-header{background:#090a0a;border-bottom:1px solid #ffffff18}
+.fit-app .sidebar nav button{border-radius:30px;padding:14px 17px;font-size:13px}
+.fit-app .page-heading{align-items:center;margin-bottom:36px}
+.fit-app .page-heading h1{letter-spacing:-.055em}
+.fit-app .eyebrow{font-size:10px;letter-spacing:.12em;font-weight:400}
+.fit-app .pill{border-radius:50px;font-weight:400;letter-spacing:.06em}
+.fit-app .primary,.fit-app .secondary{min-height:44px;padding:12px 22px;border-radius:50px;font-size:12px}
+.fit-app button:focus-visible,.fit-app input:focus-visible,.fit-app textarea:focus-visible,.fit-app select:focus-visible{outline:2px solid var(--teddy-yellow);outline-offset:4px}
+.fit-app:not(.is-interview) .card,.fit-app .routine-modal{background:var(--teddy-paper);color:var(--teddy-ink);border:1px solid transparent;border-radius:20px;color-scheme:light}
+.fit-app .card p,.fit-app .card .muted{color:var(--teddy-muted)}
+.fit-app .card .eyebrow,.fit-app .card .tag{color:var(--teddy-ink)!important}
+.fit-app .card .text-button{color:var(--teddy-ink);font-size:12px}
+.fit-app .card .text-button:hover{text-decoration:underline;text-underline-offset:4px}
+.fit-app .card .secondary{background:transparent;color:var(--teddy-ink);border:1px solid var(--teddy-ink)}
+.fit-app .card .secondary:hover{background:#1714160c}
+.fit-app .card .icon-tile{background:transparent;color:var(--teddy-ink);border:1px solid var(--teddy-rule);border-radius:50%}
+.fit-app .card .metadata,.fit-app .card .tag{color:var(--teddy-muted)}
+.fit-app .overview-grid,.fit-app .bottom-grid{gap:16px}
+.fit-app:not(.is-interview) .hero-card{background:linear-gradient(115deg,#ff4fa3,#ff91c4);color:var(--teddy-ink);padding:32px;min-height:300px}
+.fit-app .hero-card p{color:#462132}
+.fit-app .hero-card .pill{border-color:#17141640;color:var(--teddy-ink)}
+.fit-app .hero-card h2{font-size:clamp(32px,3.5vw,48px)!important;letter-spacing:-.05em}
+.fit-app .week-card{padding:28px}
+.fit-app .week-days{margin:28px 0 24px}
+.fit-app .week-days button{color:var(--teddy-muted);border-radius:50px}
+.fit-app .week-days button strong{color:var(--teddy-ink)}
+.fit-app .week-days button.selected{background:var(--teddy-yellow);color:var(--teddy-ink)}
+.fit-app .week-detail{border-color:var(--teddy-rule);color:var(--teddy-ink)}
+.fit-app .stats-grid{gap:16px;margin:16px 0 40px}
+.fit-app .stat{padding:24px}
+.fit-app .stat strong{font-size:38px;font-weight:400;letter-spacing:-.05em;color:var(--teddy-ink)}
+.fit-app .stat span{color:var(--teddy-muted)}
+.fit-app .section-heading{margin:32px 0 20px}
+.fit-app .section-heading h2{font-size:26px!important}
+.fit-app .workout-feature{padding:18px;gap:24px}
+.fit-app .workout-art{background:#ffb9d9;color:var(--teddy-ink);border-radius:12px;min-height:218px}
+.fit-app .workout-art .journey-line-art{width:100%;height:130px;transform:none;color:var(--teddy-ink)}
+.fit-app .workout-art span{color:var(--teddy-ink);font-size:8px;letter-spacing:.08em}
+.fit-app .workout-feature h2{font-size:28px!important;margin-top:12px}
+.fit-app:not(.is-interview) .coach-card{background:var(--teddy-yellow);padding:28px}
+.fit-app .coach-card h3{font-size:28px!important;margin-top:28px}
+.fit-app .history{padding:28px;margin-top:16px}
+.fit-app .history-row,.fit-app .routine-detail{border-color:var(--teddy-rule)}
+.fit-app .history-row>svg{color:var(--teddy-ink)}
+.fit-app .history-row span{color:var(--teddy-muted)}
+.fit-app .builder{padding:24px 28px;margin-bottom:28px}
+.fit-app .builder h3{font-size:24px!important}
+.fit-app .library-toolbar{gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.fit-app .segmented{border-radius:50px;border-color:#ffffff35;background:transparent;padding:4px}
+.fit-app .segmented button{border-radius:50px;padding:12px 22px;color:#fffaf6}
+.fit-app .segmented button.selected{background:var(--teddy-pink);color:var(--teddy-ink)}
+.fit-app .search,.fit-app .library-toolbar select{border-radius:50px;border-color:#ffffff35;background:transparent;color:#fffaf6;min-height:46px}
+.fit-app .search input{color:#fffaf6}
+.fit-app .search input::placeholder{color:#b4a9af}
+.fit-app .library-toolbar select option{background:#171416}
+.fit-app .routine-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fit-app .routine-card{display:flex;flex-direction:column;transition:transform .25s,background .25s}
+.fit-app .routine-card:hover{transform:translateY(-4px);background:#fff}
+.fit-app .routine-card .routine-art{order:2;background:transparent;color:var(--teddy-ink);height:130px;width:100%;padding:12px 24px 24px}
+.fit-app .routine-card .routine-art .journey-line-art{height:100%;transform:none;color:var(--teddy-ink);margin:0}
+.fit-app .routine-art>span{display:none}
+.fit-app .routine-copy{width:100%;padding:24px 24px 16px}
+.fit-app .routine-copy h3{font-size:28px!important;margin:16px 0 10px}
+.fit-app .routine-copy p{min-height:34px;font-size:12px}
+.fit-app .routine-copy .metadata{padding-top:16px;border-top:1px solid var(--teddy-rule);font-size:11px;gap:10px}
+.fit-app .routine-copy .metadata>svg{border:1px solid var(--teddy-ink);border-radius:50%;width:28px;height:28px;padding:5px;flex-shrink:0}
+.fit-app .exercise-grid{gap:16px}
+.fit-app .exercise-card{padding:26px}
+.fit-app .exercise-card h3{font-size:22px!important}
+.fit-app .card input,.fit-app .card textarea,.fit-app .card select{background:transparent;color:var(--teddy-ink);border:1px solid #17141655;border-radius:10px}
+.fit-app .card input::placeholder,.fit-app .card textarea::placeholder{color:var(--teddy-muted)}
+.fit-app .builder label,.fit-app .builder-choices button,.fit-app .chips button{color:var(--teddy-ink)}
+.fit-app .builder-choices button,.fit-app .chips button{border:1px solid var(--teddy-rule);border-radius:50px;background:transparent}
+.fit-app .builder-choices button.chosen,.fit-app .chips button{background:#ffc5df;border-color:#ffc5df}
+.fit-app .teddy-chat{max-width:1000px}
+.fit-app .interview-chat{overflow:hidden}
+.fit-app .chat-heading{padding:24px 28px;border-color:var(--teddy-rule)}
+.fit-app .chat-heading .teddy-bear{--teddy-cutout:var(--teddy-paper)}
+.fit-app .chat-heading .teddy-brand{color:var(--teddy-ink)}
+.fit-app .interview-message small{color:var(--teddy-muted);letter-spacing:.1em}
+.fit-app .interview-message p{background:#f0e9e6;color:var(--teddy-ink);padding:18px 22px;font-size:15px}
+.fit-app .interview-message.user p{background:#ffc5df;color:var(--teddy-ink)}
+.fit-app .chat-composer{background:transparent;border-color:var(--teddy-rule);padding:20px 28px}
+.fit-app .chat-composer textarea{padding:14px;min-height:74px}
+.fit-app .chat-composer .primary{border-radius:50%;padding:12px;width:46px;height:46px;min-width:46px}
+.fit-app .teddy-chat .chat-privacy{color:var(--teddy-muted);padding:0 28px 24px}
+.fit-app .schema-flow{gap:16px}
+.fit-app .schema-flow button{border-radius:16px;padding:22px;background:#191719;color:#fffaf6;border-color:#ffffff30}
+.fit-app .schema-flow button.selected{background:var(--teddy-pink);color:var(--teddy-ink);border-color:var(--teddy-pink)}
+.fit-app .schema-tables>div{border-color:var(--teddy-rule)}
+.fit-app .schema-tables code,.fit-app .card li,.fit-app .card code,.fit-app .contract-step>span,.fit-app .agent-grid summary{color:var(--teddy-ink)}
+.fit-app .preview-exercise{background:#efe8e4;color:var(--teddy-ink)}
+.fit-app .coach-result,.fit-app .agent-grid details{border-color:var(--teddy-rule)}
+.fit-app .set-row{color:var(--teddy-muted)}
+.fit-app .set-row input{color:var(--teddy-ink);background:#fff}
+.fit-app .check{border:1px solid var(--teddy-rule);background:transparent;color:var(--teddy-ink);border-radius:50%}
+.fit-app .check.checked{background:var(--teddy-yellow);border-color:var(--teddy-yellow)}
+.fit-app .routine-modal{padding:28px}
+.fit-app .routine-modal .section-top button{color:var(--teddy-ink)}
+.fit-app .routine-detail p{color:var(--teddy-muted)}
+.fit-app.compact .main-content{padding:26px 18px}
+.fit-app.compact .page-heading h1{font-size:38px!important}
+.fit-app.compact .hero-card{padding:24px;min-height:240px}
+.fit-app.compact .hero-card h2{font-size:32px!important}
+.fit-app.compact .routine-grid{grid-template-columns:1fr}
+.fit-app.compact .routine-copy{padding:22px}
+.fit-app.compact .routine-card .routine-art{height:110px}
+.fit-app.compact .builder,.fit-app.compact .week-card,.fit-app.compact .history{padding:22px}
+.fit-app.compact .stats-grid{gap:10px}
+.fit-app.compact .stat{padding:18px 12px}
+.fit-app.compact .stat strong{font-size:30px}
+.fit-app.compact .chat-heading,.fit-app.compact .chat-composer{padding:18px}
+.fit-app.compact .teddy-chat .chat-privacy{padding:0 18px 20px}
+.fit-app.compact .library-toolbar .search{width:100%;margin:0}
+@media(max-width:1000px){.fit-app .routine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.fit-app .main-content{padding:26px 18px}.fit-app .routine-grid{grid-template-columns:1fr}.fit-app .hero-card{padding:24px}.fit-app .page-heading h1{font-size:38px!important}.fit-app .builder{padding:20px}.fit-app .library-toolbar .search{width:100%;margin:0}.fit-app .routine-copy p{min-height:0}}
+.fit-app .week-days b,.fit-app .week-days .selected b,.fit-app .schema-flow button.selected span{color:var(--teddy-ink)}
+.fit-app .week-days .planned{color:var(--teddy-ink)}
+.phone-caption h2{font-family:Arial,Helvetica,sans-serif;font-weight:400;letter-spacing:-.04em}
+.fit-app .search{flex:1;max-width:320px}
+.fit-app .search input{min-width:0;width:100%}
+.fit-app.compact .search{max-width:none;flex-basis:100%}
+/* Overview's lead tile is the weekly calendar. */
+.fit-app:not(.is-interview) .week-hero{background:linear-gradient(115deg,#ff4fa3,#ff91c4);padding:32px;min-height:300px;margin-bottom:24px}
+.fit-app .week-hero h3{font-size:36px!important;letter-spacing:-.045em}
+.fit-app .week-hero .muted,.fit-app .week-hero .week-days button:not(.selected),.fit-app .week-hero .week-detail small{color:#462132}
+.fit-app .week-hero .week-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin:24px 0 0}
+.fit-app .week-hero .week-days button{flex:1;min-height:86px;border:1px solid #17141626;border-radius:18px}
+.fit-app .week-hero .week-days b{font-size:26px;font-weight:400}
+.fit-app .week-hero .week-days button:hover{background:#ffffff30}
+.fit-app .week-hero .week-days button.selected{background:#fff;border-color:#fff}
+.fit-app .week-hero .week-detail{padding-top:20px}
+.fit-app .week-hero>.text-button{margin-top:18px}
+.fit-app.compact .week-hero{padding:22px;min-height:0}
+.fit-app.compact .week-hero .week-days{gap:5px}
+.fit-app.compact .week-hero .week-days button{min-width:0;min-height:72px;padding:10px 2px;border-radius:25px}
+.fit-app.compact .week-hero .week-days b{font-size:20px}
+@media(max-width:700px){.fit-app:not(.is-interview) .week-hero{padding:22px}.fit-app .week-hero .week-days{gap:5px}.fit-app .week-hero .week-days button{min-width:0;min-height:72px;padding:10px 2px;border-radius:25px}.fit-app .week-hero .week-days b{font-size:20px}}
+
+.fit-app .week-hero .section-top>.muted{color:#462132!important;font-size:12px}
+/* One shared top navigation for web and phone. */
+.fit-app .top-navigation{height:auto;min-height:88px;gap:28px;padding:20px 40px;flex-wrap:wrap}
+.fit-app .top-brand{color:var(--teddy-pink);text-decoration:none;flex-shrink:0}
+.fit-app .top-brand .teddy-brand{font-size:18px}
+.fit-app .top-navigation nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fit-app .top-navigation nav button{display:flex;align-items:center;gap:8px;border:0;background:transparent;color:#d4cbd0;padding:12px 17px;border-radius:30px;font:inherit;font-size:13px;white-space:nowrap}
+.fit-app .top-navigation nav button.active{background:#ff4fa325;color:var(--teddy-pink)}
+.fit-app .top-navigation nav button:hover{background:#ffffff10}
+.fit-app.compact .top-navigation{padding:16px;gap:16px;display:flex}
+.fit-app.compact .top-navigation nav{width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+.fit-app.compact .top-navigation nav button{padding:10px;font-size:11px;gap:5px}
+.fit-app.compact .main-shell{padding-bottom:0}
+@media(max-width:700px){.fit-app .top-navigation{padding:18px;gap:16px}.fit-app .top-navigation nav{width:100%;flex-wrap:nowrap;overflow-x:auto}.fit-app .top-navigation nav button{padding:10px;font-size:12px}}
+.fit-app .journey{max-width:1400px;width:100%}
+.fit-app .journey>.metric-bar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;background:#fffaf6;border-radius:18px;overflow:hidden}
+.fit-app .journey>.metric-bar .overview-metric{border:0;border-right:1px solid #17141620;border-radius:0;background:transparent;padding:22px 18px;min-width:0;transform:none}
+.fit-app .journey>.metric-bar .overview-metric:last-child{border:0}
+.fit-app .journey>.metric-bar .overview-metric:hover{background:#fff}
+.fit-app .journey>.metric-bar .overview-metric-value{font-size:36px;margin:18px 0}
+.fit-app .journey>.metric-bar:has(>button:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.fit-app .journey-intentions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px;background:#fffaf6;overflow:hidden}
+.fit-app .journey-intentions label{padding:24px;border-right:1px solid #17141620;font-size:13px}
+.fit-app .journey-intentions label:last-child{border:0}
+.fit-app .journey-intentions textarea{display:block;width:100%;resize:vertical;min-height:120px;margin-top:16px;background:transparent;border:0;color:#171416;font:inherit;font-size:15px;line-height:1.6}
+.fit-app .daily-focus{background:#171416;color:#fffaf6;border-radius:18px;padding:26px 30px}
+.fit-app .daily-focus>div{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.fit-app .daily-focus h2{font-size:24px!important;margin:0}
+.fit-app .daily-focus span{font-size:11px;color:#ff96c7}
+.fit-app .daily-focus p{font-size:16px;line-height:1.7;margin:16px 0 0;color:#fffaf6}
+.fit-app .daily-focus button{background:#fffaf6;color:#171416;border:0;border-radius:30px;padding:10px 18px;margin-top:12px}
+.fit-app .journey-middle{grid-template-columns:1fr}
+.fit-app.compact .journey>.metric-bar{grid-template-columns:repeat(6,130px);overflow-x:auto}
+.fit-app.compact .journey-intentions{grid-template-columns:1fr}
+.fit-app.compact .journey-intentions label{border-right:0;border-bottom:1px solid #17141620}
+.fit-app.compact .journey>.metric-bar:has(>button:nth-child(3):last-child){grid-template-columns:repeat(3,130px)}
+@media(max-width:800px){.fit-app .journey>.metric-bar{grid-template-columns:repeat(6,145px);overflow-x:auto}.fit-app .journey-intentions{grid-template-columns:1fr}.fit-app .journey-intentions label{border-right:0;border-bottom:1px solid #17141620}.fit-app .journey>.metric-bar:has(>button:nth-child(3):last-child){grid-template-columns:repeat(3,145px)}}
+.fit-app .journey .journey-calendar{background:transparent;border:1px solid #17141635;color:#171416;min-height:0;margin:0;padding:26px;border-radius:18px}
+.fit-app .journey .journey-calendar h3{font-size:24px!important}
+.fit-app .recent-workouts{background:#fffaf6;color:#171416;padding:26px;border-radius:18px;margin-bottom:26px}
+.fit-app .recent-workouts h2{font-size:26px!important;margin:0}
+.fit-app .recent-workouts .section-top>span{font-size:12px;color:#66535d}
+.fit-app .recent-workout-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:22px}
+.fit-app .recent-workout-days>button,.fit-app .recent-workout-empty{min-width:0;display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 10px;background:transparent;border:0;border-right:1px solid #17141620;color:#171416;text-align:center;font:inherit}
+.fit-app .recent-workout-days>:last-child{border-right:0}
+.fit-app .recent-workout-days>button:hover{background:#ffe2ef;border-radius:12px}
+.fit-app .recent-workout-days b{font-size:30px;font-weight:400}
+.fit-app .recent-workout-days strong{font-size:13px;font-weight:400;overflow-wrap:anywhere;margin-top:10px}
+.fit-app .recent-workout-days span,.fit-app .recent-workout-days small{font-size:11px;color:#66535d}
+.fit-app .recent-workout-empty{justify-content:center;min-height:150px}
+.fit-app.compact .recent-workout-days{grid-template-columns:repeat(7,120px);overflow-x:auto}
+@media(max-width:800px){.fit-app .recent-workout-days{grid-template-columns:repeat(7,120px);overflow-x:auto}}
+.fit-app .journey .journey-calendar{padding:8px;min-height:0}
+.fit-app .journey .journey-calendar .week-days{margin:0}
+.fit-app .journey .daily-focus{background:#fffaf6;color:#171416}
+.fit-app .journey .daily-focus p{color:#171416}
+.fit-app .journey .daily-focus span{color:#66535d}
+.fit-app .journey .daily-focus button{background:#171416;color:#fffaf6}
+.fit-app .inline-checkin{background:#fffaf6;border-radius:18px;padding:24px;color:#171416}
+.fit-app .checkin-fields{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:22px}
+.fit-app .checkin-fields label{font-size:12px;min-width:0}
+.fit-app .checkin-fields label>div{display:flex;align-items:baseline;border-bottom:1px solid #17141655;margin-top:14px;gap:6px}
+.fit-app .checkin-fields input{width:100%;min-width:0;background:transparent;border:0;color:#171416;font:inherit;font-size:32px;padding:8px 0}
+.fit-app .checkin-fields label>div>span{white-space:nowrap;font-size:11px;color:#66535d}
+.fit-app .checkin-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;font-size:12px}
+.fit-app .checkin-actions .primary{background:#171416;border-color:#171416;color:#fffaf6}
+.fit-app .journey .checkin-summary .overview-metric{cursor:default}
+.fit-app .journey .checkin-summary .overview-metric:hover{background:transparent}
+.fit-app.compact .checkin-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:800px){.fit-app .checkin-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fit-app .inline-checkin{padding:14px 18px}
+.fit-app .inline-checkin h2{font-size:20px!important}
+.fit-app .checkin-fields{grid-template-columns:repeat(8,minmax(0,1fr));gap:10px 16px;margin-top:12px}
+.fit-app .checkin-fields label>div{margin-top:5px}
+.fit-app .checkin-fields input{font-size:23px;padding:3px 0}
+.fit-app .checkin-fields input[type=time],.fit-app .checkin-fields input[type=text]{font-size:13px;min-height:28px}
+.fit-app .checkin-supplements{grid-column:span 4}
+.fit-app .checkin-actions{margin-top:8px}
+.fit-app .checkin-actions .primary{min-height:32px;padding:6px 16px}
+.fit-app .journey>.checkin-summary{grid-template-columns:repeat(8,minmax(0,1fr))}
+.fit-app .saved-daily-details{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fffaf6;border-radius:12px;padding:12px 18px;margin-top:-18px;font-size:12px}
+.fit-app .saved-daily-details b{font-weight:400;margin-left:8px;overflow-wrap:anywhere}
+.fit-app .saved-daily-details small{margin-left:auto;color:#66535d}
+.fit-app .setup-edit{border:1px solid #17141655;border-radius:30px;padding:9px 16px;color:#171416;background:transparent;font-size:12px}
+.fit-app .first-use-setup{max-width:1000px;margin:0 auto;background:#fffaf6;color:#171416;padding:30px;border-radius:22px}
+.fit-app .first-use-setup header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.fit-app .first-use-setup header span{font-size:10px;letter-spacing:.14em}
+.fit-app .first-use-setup h1{font-size:42px!important;margin:10px 0}
+.fit-app .first-use-setup nav{display:flex;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+.fit-app .first-use-setup button{background:transparent;border:1px solid #17141635;color:#171416;border-radius:30px;padding:10px 18px;font:inherit;font-size:12px}
+.fit-app .first-use-setup button[aria-current=step]{background:#ffb9d9;border-color:#ffb9d9}
+.fit-app .first-use-setup button:disabled{opacity:.45}
+.fit-app .setup-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fit-app .setup-fields label{display:flex;flex-direction:column;gap:7px;font-size:12px}
+.fit-app .setup-fields input,.fit-app .setup-fields select,.fit-app .setup-fields textarea{width:100%;min-width:0;color:#171416;background:transparent;border:1px solid #17141640;border-radius:8px;padding:10px;font:inherit;font-size:14px}
+.fit-app .setup-fields small{color:#66535d;font-size:10px}
+.fit-app .setup-wide{grid-column:1/-1}
+.fit-app .setup-fields fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:16px}
+.fit-app .setup-fields legend{font-size:12px;margin-bottom:10px}
+.fit-app .setup-fields fieldset label{flex-direction:row;align-items:center}
+.fit-app .setup-fields input[type=checkbox]{width:16px;accent-color:#171416}
+.fit-app .setup-metric{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fit-app .setup-metric>span{grid-column:1/-1;font-size:14px}
+.fit-app .setup-metric>label{font-size:10px}
+.fit-app .first-use-setup footer{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.fit-app .first-use-setup footer>span{font-size:11px;color:#66535d}
+.fit-app .first-use-setup footer>div{display:flex;gap:8px}
+.fit-app .first-use-setup button[type=submit]{background:#171416;color:#fffaf6}
+.fit-app .first-use-setup [role=alert]{color:#a51043;margin-top:14px}
+.fit-app.compact .journey-local{display:block;position:static}
+.fit-app.compact .checkin-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fit-app.compact .checkin-supplements{grid-column:1/-1}
+.fit-app.compact .journey>.checkin-summary{grid-template-columns:repeat(8,130px)}
+.fit-app.compact .setup-fields{grid-template-columns:1fr}
+.fit-app.compact .first-use-setup{padding:20px}
+@media(max-width:800px){.fit-app .checkin-fields{grid-template-columns:repeat(4,minmax(0,1fr))}.fit-app .journey>.checkin-summary{grid-template-columns:repeat(8,130px)}.fit-app .setup-fields{grid-template-columns:1fr}.fit-app .journey-local{display:block;position:static}}
+@media(max-width:500px){.fit-app .checkin-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.fit-app .checkin-supplements{grid-column:1/-1}}

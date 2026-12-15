@@ -1,0 +1,116 @@
+{
+  "name": "Nathan A. Cruz",
+  "summary": "Business Data Analyst with 10+ years across insurance, banking, financial services, and federal consulting. Specializes in data governance, data quality, data architecture, and cloud data migration across Snowflake, AWS, and Informatica IDMC. Translates business and investigative needs into user stories, acceptance criteria, source-to-target mappings, and data pipelines that support fraud detection, regulatory compliance, and enterprise AI adoption. Leads enterprise data product onboarding to the Informatica IDMC Data Marketplace and mentors teammates on complex data pipelines.",
+  "experience": "10+ years",
+  "focus": "Data governance, data quality, data architecture, and cloud migration",
+  "contact": {
+    "email": "nathan.cruz1292@gmail.com",
+    "phone": "(704) 224-3176",
+    "phoneLink": "+17042243176"
+  },
+  "roles": [
+    {
+      "organization": "The Hartford · Remote",
+      "title": "Business Data Analyst",
+      "dates": "May 2023 – Present",
+      "paragraphs": [
+        "Translate Special Investigations Unit (SIU) needs into user stories, acceptance criteria, and technical requirements. Contribute to data pipeline design that joins Claims, First-Party, and Third-Party data into nested Parquet datasets for Quantexa ingestion.",
+        "Co-designed change data capture strategies, historical and incremental loads, and source-to-target mappings. Support Quantexa entity resolution, investigative scoring, data validation, and pipeline optimization.",
+        "Support Oracle-to-Snowflake migration through data reconciliation, testing, and solution delivery."
+      ],
+      "bullets": [
+        "Support enterprise AI product development, delivery, and rollout; develop adoption strategies and coordinate product launches, stakeholder engagement, and EDS enablement.",
+        "Built a centralized SharePoint knowledge hub for product documentation, communications, and adoption; present AI capabilities and initiatives to senior leadership.",
+        "Collaborate on backlog prioritization, user stories, and Agile delivery of AI engineering tools; use AI tools to draft user stories and acceptance criteria.",
+        "Lead the team onboarding three enterprise data products to the Informatica IDMC Data Marketplace.",
+        "Define product lineage, data quality rules, and metrics; author requirements so products meet quality metrics before publication.",
+        "Support data cataloging, metadata management, business glossary alignment, and marketplace enablement; serve as a data steward for governance, ownership, and product management.",
+        "Mentor new hires on complex data pipelines and created the team onboarding guide."
+      ]
+    },
+    {
+      "organization": "ASRC Federal · Remote",
+      "title": "Cloud Data Warehouse Senior Technical Requirements Analyst",
+      "dates": "July 2022 – May 2023",
+      "paragraphs": [],
+      "bullets": [
+        "Coordinated with developers and the Economic Development Administration on an AWS cloud migration.",
+        "Gathered requirements and built source-to-target mappings for migration from on-premises systems to AWS.",
+        "Led daily stand-ups and client and milestone meetings, maintaining visibility into project status."
+      ]
+    },
+    {
+      "organization": "Booz Allen Hamilton · Remote",
+      "title": "Senior Consultant, Data Quality Engineer",
+      "dates": "October 2021 – June 2022",
+      "paragraphs": [],
+      "bullets": [
+        "Developed a data quality framework to measure data across source systems, a data warehouse, and a data lake.",
+        "Translated business rules into data quality rules with business owners and cataloged them in Collibra.",
+        "Built data quality rule configuration files and visualizations that reported quality metrics to leadership."
+      ]
+    },
+    {
+      "organization": "Booz Allen Hamilton · Herndon, Virginia",
+      "title": "Senior Consultant, Data Warehouse: Business/Data Analyst",
+      "dates": "October 2019 – October 2021",
+      "paragraphs": [],
+      "bullets": [
+        "Documented data warehouse ingestion processes and requirements, with attention to data integrity and security.",
+        "Performed data analysis and led small and medium projects through the full project lifecycle.",
+        "Served as a subject matter expert on business applications, data definitions, and warehouse transformations.",
+        "Led requirements sessions and translated client goals into mapping documents; tested ETL feeds and triaged defects.",
+        "Supported concurrent warehouse projects as a liaison between IT and business stakeholders.",
+        "Optimized the monthly close process with Tableau and SQL, reducing the effort from seven employees for several hours twice a month to three employees for 30 minutes per close; documented end-to-end procedures in Confluence."
+      ]
+    },
+    {
+      "organization": "Bank of America · Charlotte, North Carolina",
+      "title": "IT Business Analyst III, Data and Project Management",
+      "dates": "November 2017 – September 2019",
+      "paragraphs": [],
+      "bullets": [
+        "Supported Data Quality Control Standards compliance by tracking metrics and progress and preparing documentation and evidence with Excel, SQL, Oracle, and Netezza.",
+        "Ran governance and metrics routines, prepared status updates, and delivered ad hoc reporting to management."
+      ]
+    },
+    {
+      "organization": "LPL Financial · Fort Mill, South Carolina",
+      "title": "Project Specialist / Database Analyst",
+      "dates": "April 2017 – November 2017",
+      "paragraphs": [],
+      "bullets": [
+        "Analyzed the Turnkey Asset Management Program line of business and its associated data.",
+        "Partnered with business stakeholders to move account tracking from spreadsheets to a database.",
+        "Designed an MS Access operational database and wrote and modified SQL and Access queries."
+      ]
+    },
+    {
+      "organization": "Wells Fargo · Charlotte, North Carolina",
+      "title": "Collateral Margin Analyst",
+      "dates": "February 2016 – April 2017",
+      "paragraphs": [],
+      "bullets": [
+        "Mitigated counterparty risk for OTC, cleared, and futures products through daily collateral management and margin activities with clients, the FCM, and ICE, LCH, and CME clearinghouses."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "University of North Carolina at Charlotte · Charlotte, North Carolina",
+      "dates": "August 2015",
+      "credential": "Bachelor of Science in Business Administration, Finance"
+    },
+    {
+      "school": "University of North Carolina at Charlotte · Charlotte, North Carolina",
+      "dates": "May 2019",
+      "credential": "24-week Data Analytics and Visualization Boot Camp covering Python, Pandas, Matplotlib, VBA, MySQL, MongoDB, JavaScript, JSON, Web APIs, Tableau, Hadoop, Spark, AWS, and machine learning."
+    }
+  ],
+  "skills": [
+    "Data & Cloud Platforms: Snowflake, Oracle, SQL Server, Netezza, Databricks, AWS, Informatica IDMC, Quantexa, Collibra",
+    "Languages & Tools: SQL, Python, PySpark, R, Bash, JSON, Parquet, Tableau, TOAD Data Point, Splunk, GitHub, PuTTY, Notepad++, MS Access, Excel",
+    "Data Management: Data Governance, Data Quality, Data Stewardship, Metadata Management, Data Lineage, Data Cataloging, Change Data Capture, ETL, Source-to-Target Mapping, Data Migration, Entity Resolution",
+    "Business & Delivery: Business Analysis, Requirements Gathering, User Stories, Acceptance Criteria, Backlog Prioritization, Stakeholder Management, Mentoring & Onboarding, Agile/Scrum, JIRA, Confluence, SharePoint, AI Adoption, Bloomberg, SWIFT"
+  ]
+}
